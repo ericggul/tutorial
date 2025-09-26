@@ -1,0 +1,83 @@
+.container {
+  padding: 4rem 2rem;
+}
+
+.main {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.header h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.header p {
+  font-size: 1.25rem;
+  color: #666;
+}
+
+.section {
+  margin-bottom: 4rem;
+}
+
+.section h2 {
+  font-size: 2rem;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.missionContent {
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.teamGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+.teamMember {
+  text-align: center;
+}
+
+.teamMember img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+.teamMember h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.teamMember p {
+  color: #666;
+}
+
+.valuesList {
+  list-style: none;
+  padding: 0;
+}
+
+.valuesList li {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.valuesList li strong {
+  display: block;
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
